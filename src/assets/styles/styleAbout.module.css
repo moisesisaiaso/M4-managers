@@ -1,0 +1,281 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-black-deep);
+    width: 100%;
+    
+}
+
+
+
+.head{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background-image: url("../fondo.jpeg");
+    
+    
+    
+}
+
+
+.section1{
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 5rem 0.5rem 1rem 5rem;
+    background-color: var(--color-black-deep);
+    width: 55% !important;
+    
+}
+
+
+
+.headInfo{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.services{
+    display: block;
+    
+    width: 70rem;
+    margin-top: 2rem;
+    z-index: 2;
+    display: flex;
+    gap: 1rem;
+    background-color:  #0004;
+
+
+    
+}
+.section2{
+    padding: 3rem 3rem 1rem 3rem;
+    flex-grow: 2;
+}
+
+hr{
+  border-bottom: 2px solid var(--color-green-neon); /* tu color corporativo */ 
+  width: 55px;
+}
+
+
+.services div{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5rem;   
+    
+    
+}
+
+.services .serviceItem::after{
+    content: "";
+    width: 2px;
+    height: 45px;
+    background-color: bisque;
+    
+}
+
+.serviceItem > span > h3, span > h3{
+    font-size: 2rem !important;
+    color: var(--color-green-neon);
+}
+
+.serviceItem > span > h4, span > h4{
+    color: white;
+}
+
+
+
+.button{
+    padding: 0.8rem 2rem;
+    background-color: transparent;
+    border: 2px solid var(--color-green-neon);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.button:hover{
+    background-color: var(--color-green-dark);
+}
+.button1{
+    background-color: var(--color-green-neon);
+    color: var(--color-black-deep);
+}
+.button2{
+    background-color: transparent;
+    border: 2px solid var(--color-green-neon);
+    color: white;
+}
+
+@media (max-width: 768px) {
+  .section1{
+    padding: 3rem 1rem 1rem 2rem;
+    width: 100% !important;
+  }
+
+  .services{
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .services div{
+    flex: 1 1 45%;
+  }
+
+  .info1{
+    font-size: 2.5rem;
+  }
+
+  .info2{
+    width: 100% !important;
+    font-size: 1rem;
+  }
+
+  .section2{
+    padding: 2rem 1.5rem;
+  }
+
+  .cardAgendar{
+    flex-direction: column;
+    text-align: center;
+    padding: 1.5rem;
+  }
+
+  .buttons{
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .sectionAgendar{
+    padding: 0 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section1{
+    padding: 2rem 1rem;
+  }
+
+  .services{
+    flex-direction: column;
+  }
+
+  .services div{
+    flex: 1 1 100%;
+  }
+
+  .info1{
+    font-size: 2rem;
+  }
+
+  .serviceItem > span > h3, span > h3{
+    font-size: 1.5rem !important;
+  }
+
+  .cardAgendar{
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .cardInfo h4{
+    font-size: 1rem;
+  }
+}
+
+
+
+.title{
+    color: var(--color-green-neon);
+    font-size: 1rem;
+
+}
+.info1{
+    font-size: 3.5rem;
+    color: white;
+}
+
+span{
+    color: var(--color-green-neon);
+}
+
+
+
+.info2{
+    font-size: var(--font-secondary);
+    color: white;
+    width: 70% !important;
+}
+
+
+.sectionAgendar{
+    width: 100%;
+    padding: 0 2.8rem;
+}
+
+.cardAgendar{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 1rem 1.8rem;
+    gap: 2rem;
+    border: 1px solid var(--color-green-neon);
+    margin-bottom: 2rem;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.icon{
+    color: var(--color-green-dark)
+}
+
+.cardInfo h4{
+    font-size: 1.2rem;
+}
+
+.cardInfo p{
+    font-size: 1rem;
+}
+
+
+
+.buttons{
+    display: flex;
+    gap: 1rem;
+    
+    
+}
+.button{
+    padding: 0.8rem 1rem;
+    background-color: transparent;
+    border: 2px solid var(--color-green-neon);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    flex-grow: 1;
+}
+
+.button1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+.button:hover{
+    background-color: var(--color-green-dark);
+}
+.button1{
+    background-color: var(--color-green-neon);
+    color: var(--color-black-deep);
+}
+.button2{
+    background-color: transparent;
+    border: 2px solid var(--color-green-neon);
+    color: white;
+}

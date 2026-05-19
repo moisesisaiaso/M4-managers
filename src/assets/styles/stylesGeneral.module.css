@@ -1,0 +1,135 @@
+:root {
+  /* 🎨 Paleta de colores */
+  --color-black-deep: #050505;
+  --color-green-neon: #00FF66;
+  --color-green-dark: #00C853;
+  --color-white-premium: #F5F5F5;
+  --color-gray-elegant: #A0A0A0;
+  --color-blue-tech: #0A84FF;
+
+  /* 🔤 Tipografías */
+  --font-primary: 'Manrope', sans-serif;
+  --font-alt-1: 'Satoshi', sans-serif;
+  --font-alt-2: 'General Sans', sans-serif;
+  --font-alt-3: 'Inter', sans-serif;
+  --font-alt-4: 'Plus Jakarta Sans', sans-serif;
+
+  /* 📏 Tamaños de texto */
+  --font-hero-desktop: 80px;   /* puedes escalar hasta 100px */
+  --font-secondary: 22px;
+  --font-button: 16px;         /* hasta 18px según necesidad */
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body {
+    background-color: var(--color-black-deep);
+    font-family: var(--font-primary);
+    font-size: var(--font-button);
+    color: var(--color-white-premium);
+}
+
+
+/* Estilos de navegación */
+/* stylesGeneral.module.css */
+.header {
+  background-color: #050505;
+  color: white;
+  padding: 1rem;
+}
+.nav{
+  display: flex;
+  justify-content: space-between;
+  align-content: center;
+  gap: 1rem;
+  color: white;
+  padding: 0.5rem 2rem;
+  align-items: center;
+ 
+}
+
+.logo{
+  background-color: #00FF66;
+  display: flex;
+  align-items: center;
+}
+
+.logo img{
+  height: 3rem;
+}
+
+.nav .links {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 2rem;
+    width: 55%;
+}
+
+.nav .links> a{
+  padding: 0.8rem 0;
+}
+
+.active {
+  display: flex;
+  flex-direction: row;
+  font-weight: bold;
+  text-decoration: none;
+  border-bottom: 2px solid var(--color-green-neon); /* tu color corporativo */ 
+}
+
+
+
+.nav a{
+  text-decoration: none;
+  color: white;
+}
+.button{
+  padding: 0.8rem 2rem;
+  background-color: transparent;
+  border: 2px solid var(--color-green-neon);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.button:hover{
+  background-color: var(--color-green-dark);
+}
+
+@media (max-width: 768px) {
+  .nav{
+    flex-direction: column;
+    padding: 0.5rem 1rem;
+  }
+
+  .nav .links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.8rem;
+    width: 100%;
+  }
+
+  .nav .links > a {
+    padding: 0.5rem 0;
+  }
+
+  .button {
+    padding: 0.6rem 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav .links {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+
+/* MAIN */
